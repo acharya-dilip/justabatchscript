@@ -1,0 +1,1 @@
+Heelo This is a batch script that I'll place in my startup to tell me to commit to github
